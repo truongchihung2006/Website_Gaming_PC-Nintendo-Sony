@@ -1,79 +1,90 @@
 
 <?php
-$currentPage = basename($_SERVER['PHP_SELF']);
-?>
+require_once __DIR__ . '/functions.php';
 
+$pageTitle = $pageTitle ?? 'Gaming Store - Thế giới thiết bị Gaming';
+
+$successMessage = getFlash('success');
+$errorMessage = getFlash('error');
+?>
 <!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gaming Store - Thế giới Gaming</title>
+
+    <title><?= e($pageTitle) ?></title>
+
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<div class="top-bar">
-    Chào mừng bạn đến với Gaming Store - Thiên đường Gaming!
-</div>
-
-<header class="main-header">
-    <div class="container header-content">
+<header class="site-header">
+    <div class="container header-container">
 
         <a href="index.php" class="logo">
-            <span>GAMING</span> STORE
+            GAMING<span>STORE</span>
         </a>
 
-        <form action="products.php" method="GET" class="search-box">
-            <input
-                type="text"
-                name="q"
-                placeholder="Tìm kiếm máy chơi game, phụ kiện..."
-            >
-            <button type="submit">Tìm kiếm</button>
-        </form>
+        <nav class="main-nav">
+            <a href="index.php">Trang chủ</a>
+            <a href="products.php">Sản phẩm</a>
+            <a href="products.php?category=playstation">PlayStation</a>
+            <a href="products.php?category=nintendo">Nintendo</a>
+            <a href="products.php?category=pc-gaming">PC Gaming</a>
+        </nav>
 
         <div class="header-actions">
-            <a href="login.php">Tài khoản</a>
-            <a href="cart.php" class="cart-link">
+            <a href="cart.php" class="header-link">
                 Giỏ hàng
-                <span class="cart-count">0</span>
             </a>
+
+            <?php if (isLoggedIn()): ?>
+
+                <a href="profile.php" class="header-link">
+                    Tài khoản
+                </a>
+
+                <a href="logout.php" class="header-link">
+                    Đăng xuất
+                </a>
+
+                <?php if (isAdmin()): ?>
+                    <a href="admin/index.php" class="header-link admin-link">
+                        Quản trị
+                    </a>
+                <?php endif; ?>
+
+            <?php else: ?>
+
+                <a href="login.php" class="header-link">
+                    Đăng nhập
+                </a>
+
+                <a href="register.php" class="register-link">
+                    Đăng ký
+                </a>
+
+            <?php endif; ?>
         </div>
 
     </div>
 </header>
 
-<nav class="navbar">
-    <div class="container nav-content">
-
-        <button class="menu-toggle" id="menuToggle">
-            ☰ Danh mục
-        </button>
-
-        <ul class="nav-menu" id="navMenu">
-            <li>
-                <a href="index.php">Trang chủ</a>
-            </li>
-
-            <li>
-                <a href="products.php?category_id=2">Sony PlayStation</a>
-            </li>
-
-            <li>
-                <a href="products.php?category_id=3">Nintendo</a>
-            </li>
-
-            <li>
-                <a href="products.php?category_id=4">PC Gaming</a>
-            </li>
-
-            <li>
-                <a href="products.php?category_id=9">Phụ kiện Gaming</a>
-            </li>
-        </ul>
-
+<?php if ($successMessage): ?>
+    <div class="container">
+        <div class="alert alert-success">
+            <?= e($successMessage) ?>
+        </div>
     </div>
-</nav>
-</body>
-</html>
+<?php endif; ?>
+
+<?php if ($errorMessage): ?>
+    <div class="container">
+        <div class="alert alert-error">
+            <?= e($errorMessage) ?>
+        </div>
+    </div>
+<?php endif; ?>
+
+<main class="main-content">
