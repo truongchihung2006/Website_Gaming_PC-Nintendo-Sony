@@ -131,6 +131,10 @@ $errorMessage = getFlash('error');
                     <a href="admin/index.php" class="header-link admin-link">
                         Quản trị
                     </a>
+
+                    <a href="admin/orders.php" class="header-link admin-link">
+                        Quản lý đơn hàng
+                    </a>
                 <?php endif; ?>
 
             <?php else: ?>
