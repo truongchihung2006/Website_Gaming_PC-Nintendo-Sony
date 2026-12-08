@@ -17,6 +17,27 @@ $errorMessage = getFlash('error');
 
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
+
+<style>
+    .sign-in-link {
+        background: #01e71f;
+        color: white;
+        padding: 8px 15px;
+        border-radius: 5px;
+    }
+
+    .sign-in-link:hover {
+        background: #026d10;
+        transform: translateY(-2px);
+    }
+
+    .register-link:hover {
+        background: #8f0b16;
+        transform: translateY(-2px);
+    }
+    
+</style>
+
 <body>
 
 <header class="site-header">
@@ -62,7 +83,7 @@ $errorMessage = getFlash('error');
 
             <?php else: ?>
 
-                <a href="login.php" class="header-link">
+                <a href="login.php" class="sign-in-link">
                     Đăng nhập
                 </a>
 
