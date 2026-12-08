@@ -35,14 +35,19 @@ $errorMessage = getFlash('error');
         </nav>
 
         <div class="header-actions">
-            <a href="cart.php" class="header-link">
-                Giỏ hàng
-            </a>
-
+            
             <?php if (isLoggedIn()): ?>
 
                 <a href="profile.php" class="header-link">
                     Tài khoản
+                </a>
+
+                <a href="cart.php" class="header-link">
+                Giỏ hàng
+                </a>
+
+                <a href="orders.php" class="header-link">
+                    Đơn hàng
                 </a>
 
                 <a href="logout.php" class="header-link">
