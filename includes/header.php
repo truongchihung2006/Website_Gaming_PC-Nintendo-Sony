@@ -2,7 +2,7 @@
 <?php
 require_once __DIR__ . '/functions.php';
 
-$pageTitle = $pageTitle ?? 'Gaming Store - Thế giới thiết bị Gaming';
+$pageTitle = $pageTitle ?? 'Gaming World - Thế giới thiết bị Gaming và phụ kiện chơi game';
 
 $successMessage = getFlash('success');
 $errorMessage = getFlash('error');
@@ -23,7 +23,7 @@ $errorMessage = getFlash('error');
     <div class="container header-container">
 
         <a href="index.php" class="logo">
-            GAMING<span>STORE</span>
+            <span>GAMING</span><span> WORLD</span>
         </a>
 
         <nav class="main-nav">
