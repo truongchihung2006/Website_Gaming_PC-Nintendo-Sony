@@ -5,9 +5,9 @@
     <div class="container footer-container">
 
         <div class="footer-column">
-            <h3>GAMING STORE</h3>
+            <h3>GAMING WORLD</h3>
             <p>
-                Cửa hàng chuyên cung cấp máy chơi game,
+                Website chuyên cung cấp máy chơi game,
                 thiết bị PC Gaming và phụ kiện Gaming.
             </p>
         </div>
@@ -31,8 +31,10 @@
 
     <div class="footer-bottom">
         <p>
-            &copy; <?= date('Y') ?> Gaming Store.
-            All rights reserved.
+            &copy; <?= date('Y') ?> Gaming World.
+            Copyright to Trương Chí Hùng.
+            This website is just a pratical projects only.
+            Please do not copy or use this website for commercial purposes.
         </p>
     </div>
 </footer>
