@@ -35,6 +35,58 @@ $errorMessage = getFlash('error');
         background: #8f0b16;
         transform: translateY(-2px);
     }
+
+    .account-link {
+        background: #3a04fb;
+        color: #333;
+        padding: 8px 15px;
+        border-radius: 5px;
+    }
+
+    .account-link:hover {
+        background: #0d0585;
+        color: white;
+        transform: translateY(-2px);
+    }
+
+    .cart-link {
+        background: #f5e903;
+        color: #333;
+        padding: 8px 15px;
+        border-radius: 5px;
+    }
+
+    .cart-link:hover {
+        background: #cab300;
+        color: white;
+        transform: translateY(-2px);
+    }
+
+    .orders-link {
+        background: #c57300;
+        color: #333;
+        padding: 8px 15px;
+        border-radius: 5px;
+    }
+
+    .orders-link:hover {
+        background: #d48e02;
+        color: white;
+        transform: translateY(-2px);
+    }
+
+    .logout-link {
+        background: #e63946;
+        color: #333;
+        padding: 8px 15px;
+        border-radius: 5px;
+    }
+
+    .logout-link:hover {
+        background: #930b16;
+        color: white;
+        transform: translateY(-2px);
+    }
     
 </style>
 
@@ -59,19 +111,19 @@ $errorMessage = getFlash('error');
             
             <?php if (isLoggedIn()): ?>
 
-                <a href="profile.php" class="header-link">
+                <a href="profile.php" class="account-link">
                     Tài khoản
                 </a>
 
-                <a href="cart.php" class="header-link">
+                <a href="cart.php" class="cart-link">
                 Giỏ hàng
                 </a>
 
-                <a href="orders.php" class="header-link">
+                <a href="orders.php" class="orders-link">
                     Đơn hàng
                 </a>
 
-                <a href="logout.php" class="header-link">
+                <a href="logout.php" class="logout-link">
                     Đăng xuất
                 </a>
 
