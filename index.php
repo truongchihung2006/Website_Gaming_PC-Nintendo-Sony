@@ -2,7 +2,7 @@
 <?php
 require_once __DIR__ . '/includes/functions.php';
 
-$pageTitle = 'Gaming Store - Cửa hàng thiết bị Gaming';
+$pageTitle = 'Gaming World - Thế giới thiết bị Gaming và phụ kiện chơi game';
 
 try {
     // Lấy sản phẩm mới nhất.
@@ -63,7 +63,7 @@ require_once __DIR__ . '/includes/header.php';
 <section class="hero">
     <div class="container hero-content">
         <div class="hero-text">
-            <span class="hero-label">WELCOME TO GAMING STORE</span>
+            <span class="hero-label">WELCOME TO GAMING WORLD</span>
 
             <h1>
                 Khám phá thế giới
@@ -83,7 +83,7 @@ require_once __DIR__ . '/includes/header.php';
         <div class="hero-visual">
             <div class="hero-circle">
                 <span>GAMING</span>
-                <strong>STORE</strong>
+                <strong>WORLD</strong>
             </div>
         </div>
     </div>
