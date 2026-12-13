@@ -2,7 +2,7 @@
 <?php
 require_once __DIR__ . '/includes/functions.php';
 
-$pageTitle = 'Danh sách sản phẩm - Gaming Store';
+$pageTitle = 'Danh sách sản phẩm - Gaming World';
 
 $keyword = trim($_GET['keyword'] ?? '');
 $categoryId = filter_input(INPUT_GET, 'category_id', FILTER_VALIDATE_INT) ?: 0;
@@ -142,7 +142,7 @@ require_once __DIR__ . '/includes/header.php';
 
     <div class="products-heading">
         <div>
-            <span class="section-subtitle">GAMING STORE</span>
+            <span class="section-subtitle">GAMING WORLD</span>
             <h1>Danh sách sản phẩm</h1>
             <p>Khám phá các thiết bị và phụ kiện Gaming.</p>
         </div>
