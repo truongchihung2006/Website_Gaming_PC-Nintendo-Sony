@@ -21,7 +21,7 @@ try {
         LEFT JOIN categories c ON p.category_id = c.id
         WHERE p.status = 'active'
         ORDER BY p.created_at DESC
-        LIMIT 8
+        LIMIT 32
     ";
 
     $newProducts = $pdo->query($newSql)->fetchAll();
@@ -43,7 +43,7 @@ try {
         WHERE p.status = 'active'
           AND p.discount > 0
         ORDER BY p.discount DESC, p.created_at DESC
-        LIMIT 8
+        LIMIT 16
     ";
 
     $featuredProducts = $pdo->query($featuredSql)->fetchAll();
