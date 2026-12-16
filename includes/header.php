@@ -111,39 +111,39 @@ $errorMessage = getFlash('error');
             
             <?php if (isLoggedIn()): ?>
 
-                <a href="profile.php" class="account-link">
+                <a href="/Website Gaming/tai-khoan" class="account-link">
                     Tài khoản
                 </a>
 
-                <a href="cart.php" class="cart-link">
-                Giỏ hàng
+                <a href="/Website Gaming/gio-hang" class="cart-link">
+                    Giỏ hàng
                 </a>
 
-                <a href="orders.php" class="orders-link">
+                <a href="/Website Gaming/don-hang" class="orders-link">
                     Đơn hàng
                 </a>
 
-                <a href="logout.php" class="logout-link">
+                <a href="/Website Gaming/dang-xuat" class="logout-link">
                     Đăng xuất
                 </a>
 
                 <?php if (isAdmin()): ?>
-                    <a href="admin/index.php" class="header-link admin-link">
+                    <a href="/Website Gaming/admin" class="header-link admin-link">
                         Quản trị
                     </a>
 
-                    <a href="admin/orders.php" class="header-link admin-link">
+                    <a href="/Website Gaming/admin/orders.php" class="header-link admin-link">
                         Quản lý đơn hàng
                     </a>
                 <?php endif; ?>
 
             <?php else: ?>
 
-                <a href="login.php" class="sign-in-link">
+                <a href="/Website Gaming/dang-nhap" class="sign-in-link">
                     Đăng nhập
                 </a>
 
-                <a href="register.php" class="register-link">
+                <a href="/Website Gaming/dang-ky" class="register-link">
                     Đăng ký
                 </a>
 
