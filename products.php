@@ -228,7 +228,7 @@ require_once __DIR__ . '/includes/header.php';
                     Áp dụng bộ lọc
                 </button>
 
-                <a href="products.php" class="btn-reset">
+                <a href="/Website Gaming/san-pham" class="btn-reset">
                     Xóa bộ lọc
                 </a>
 
@@ -331,7 +331,7 @@ require_once __DIR__ . '/includes/header.php';
                                 <?php else: ?>
 
                                     <div class="no-product-image">
-                                        GAMING STORE
+                                        GAMING WORLD
                                     </div>
 
                                 <?php endif; ?>
