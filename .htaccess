@@ -1,0 +1,36 @@
+
+RewriteEngine On
+
+# Không viết lại những file và thư mục đang tồn tại
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Trang chủ
+RewriteRule ^$ index.php [L]
+
+# Sản phẩm
+RewriteRule ^san-pham/?$ products.php [L,QSA]
+RewriteRule ^san-pham/([0-9]+)/?$ product-detail.php?id=$1 [L,QSA]
+
+# Tài khoản
+RewriteRule ^dang-nhap/?$ login.php [L,QSA]
+RewriteRule ^dang-ky/?$ register.php [L,QSA]
+RewriteRule ^dang-xuat/?$ logout.php [L,QSA]
+RewriteRule ^tai-khoan/?$ profile.php [L,QSA]
+
+# Mua hàng
+RewriteRule ^gio-hang/?$ cart.php [L,QSA]
+RewriteRule ^thanh-toan/?$ checkout.php [L,QSA]
+RewriteRule ^don-hang/?$ orders.php [L,QSA]
+
+# Quản trị
+RewriteRule ^admin/?$ admin/index.php [L,QSA]
+RewriteRule ^admin/don-hang/?$ admin/orders.php [L,QSA]
+RewriteRule ^admin/san-pham/?$ admin/products.php [L,QSA]
+RewriteRule ^admin/danh-muc/?$ admin/categories.php [L,QSA]
+RewriteRule ^admin/thuong-hieu/?$ admin/brands.php [L,QSA]
+RewriteRule ^admin/nguoi-dung/?$ admin/users.php [L,QSA]
+RewriteRule ^admin/danh-gia/?$ admin/reviews.php [L,QSA]
+RewriteRule ^admin/ton-kho/?$ admin/inventory.php [L,QSA]
+RewriteRule ^admin/thong-ke/?$ admin/reports.php [L,QSA]
